@@ -1,0 +1,21 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: configmap
+data:
+  restaurantdb_url: jdbc:postgresql://postgresql-db-instance.chkiomwe0r6x.eu-west-2.rds.amazonaws.com:5432/restaurantlistingdb
+  foodcataloguedb_url: jdbc:postgresql://postgresql-db-instance.chkiomwe0r6x.eu-west-2.rds.amazonaws.com:5432/foodcataloguedb
+  userdb_url: jdbc:postgresql://postgresql-db-instance.chkiomwe0r6x.eu-west-2.rds.amazonaws.com:5432/usermsdb
+  orderdb_url: mongodb+srv://kumarsb020_db_user:eirnPnN8oCh8J4vB@atlas-cluster.ddvq2lv.mongodb.net/
+  eureka_service_address: http://eureka-0.eureka-service:8761/eureka
+
+  
+  # restaurantdb: restaurantdb
+  # mysql-server: mysql-service    # The name of mysql service
+  # mysql-user-username: root
+  # citizen_database_url: jdbc:mysql://mysql-service:3306/citizendb
+  # foodcataloguedb_url: jdbc:mysql://mysql-service:3306/foodcataloguedb
+  # userdb_url: jdbc:mysql://mysql-service:3306/userdb
+  # foodcataloguedb: foodcataloguedb
+  # userdb: userdb
+  
